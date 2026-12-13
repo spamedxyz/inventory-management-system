@@ -101,3 +101,21 @@ git commit -m "Add desktop inventory application and stock integrity tests"
 ```
 
 Use branches such as `feature/report-filters` and `fix/stock-validation`. Run the tests before opening a pull request. Review and merge changes into `main` after checks pass. Example commits include `Add date filtering to stock movement reports` and `Test rollback after a rejected ledger insert`. The ignore rules exclude local databases, virtual environments, logs and CSV exports.
+## Product Management
+
+The Inventory Management System provides product management functionality to help users maintain product records.
+
+### Product Features
+- Add new products with SKU, name, category, description, and pricing details.
+- Update existing product information.
+- Search products by name or SKU.
+- Filter products by category.
+- Validate product information before saving.
+- Maintain opening stock records and transaction history.
+- Prevent unauthorized users from modifying product records.
+
+### Product Search
+The catalog module supports searching products using their names or SKUs. Users can also filter the displayed products by category.
+
+### Inventory Integrity
+Existing product quantities are adjusted through stock-in and stock-out operations rather than directly through product editing. This helps maintain accurate inventory records.
